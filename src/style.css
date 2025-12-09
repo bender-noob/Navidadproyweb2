@@ -1,0 +1,41 @@
+body{
+    background-color: rgb(138, 4, 4);
+}
+.cuerpo{
+    width: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: 1fr 2fr 2fr 1fr;
+    grid-template-areas: 
+    "navbar navbar navbar"
+    "slider contenido contenido"
+    "slider contenido contenido"
+    "pie pie pie"
+    ;
+}
+.navegacion, .menuizq, .contenido, .footpag{
+    border: 1px solid black;
+}
+.container-fluid{
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScpPmnxvtOEvBi2h9lt59goP0HfPRhPpKX9Q&s");
+}
+.navegacion{
+    grid-area: navbar;
+    background-color: red;
+
+}
+.menuizq{
+    grid-area: slider;
+    background-color: rgb(231, 12, 12);
+}
+.contenido{grid-area: contenido;}
+.footpag{
+    color: white;
+    grid-area: pie;
+background-color: green;}
+.links{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 10px;
+}
